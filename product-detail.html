@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADIDAS HANDBALL SPEZIAL - Sneakerskuy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>SNEAKERSKUY</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#newarrivals">On Sale</a></li>
+                        <li><a href="index.html#categories">New Arrivals</a></li>
+                        <li><a href="index.html#brands">Brands</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-icons">
+                    <input type="text" placeholder="Search for products..." class="search-bar">
+                    <a href="cart.html" title="View cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section">
+        <div class="container">
+            <nav class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="index.html#newarrivals">Products</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>ADIDAS HANDBALL SPEZIAL</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-content">
+                <!-- Product Images -->
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="img/product 1.jfif" alt="ADIDAS HANDBALL SPEZIAL" id="mainImage">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="img/product 1.jfif" alt="Product View 1" class="thumbnail active" data-image="img/product 1.jfif">
+                        <img src="img/product 2.jfif" alt="Product View 2" class="thumbnail" data-image="img/product 2.jfif">
+                        <img src="img/product 3.jfif" alt="Product View 3" class="thumbnail" data-image="img/product 3.jfif">
+                        <img src="img/product 4.jfif" alt="Product View 4" class="thumbnail" data-image="img/product 4.jfif">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info-detail">
+                    <div class="product-header">
+                        <h1 class="product-title">ADIDAS HANDBALL SPEZIAL</h1>
+                        <p class="product-sku">SKU: ADIHANSPE-001</p>
+                    </div>
+
+                    <div class="product-rating-detail">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="rating-value">4.5 out of 5</span>
+                        <span class="reviews-count">(328 reviews)</span>
+                    </div>
+
+                    <div class="product-pricing">
+                        <span class="current-price">Rp.409.000</span>
+                        <span class="original-price">Rp.659.000</span>
+                        <span class="discount-badge">-38%</span>
+                    </div>
+
+                    <div class="product-description">
+                        <p>Experience ultimate comfort and style with the ADIDAS HANDBALL SPEZIAL. Engineered with premium materials for maximum durability and performance. Perfect for daily wear and athletic activities.</p>
+                    </div>
+
+                    <!-- Size Selection -->
+                    <div class="product-option">
+                        <label>Size:</label>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="38">38</button>
+                            <button class="size-btn" data-size="39">39</button>
+                            <button class="size-btn" data-size="40" data-available="true">40</button>
+                            <button class="size-btn active" data-size="41" data-available="true">41</button>
+                            <button class="size-btn" data-size="42" data-available="true">42</button>
+                            <button class="size-btn" data-size="43" data-available="true">43</button>
+                            <button class="size-btn" data-size="44">44</button>
+                            <button class="size-btn" data-size="45">45</button>
+                        </div>
+                    </div>
+
+                    <!-- Color Selection -->
+                    <div class="product-option">
+                        <label>Color:</label>
+                        <div class="color-options">
+                            <button class="color-btn active" style="background-color: #E0E0E0;" data-color="White" title="White"></button>
+                            <button class="color-btn" style="background-color: #000000;" data-color="Black" title="Black"></button>
+                            <button class="color-btn" style="background-color: #87CEEB;" data-color="Blue" title="Blue"></button>
+                            <button class="color-btn" style="background-color: #90EE90;" data-color="Green" title="Green"></button>
+                            <button class="color-btn" style="background-color: #FFB6C1;" data-color="Pink" title="Pink"></button>
+                        </div>
+                    </div>
+
+                    <!-- Quantity Selection -->
+                    <div class="product-option">
+                        <label>Quantity:</label>
+                        <div class="quantity-selector">
+                            <button class="qty-btn minus-btn">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" value="1" class="qty-input" min="1" max="10">
+                            <button class="qty-btn plus-btn">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <!-- Product Meta -->
+                    <div class="product-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <p class="meta-label">Free Shipping</p>
+                                <p class="meta-value">On orders over Rp.500.000</p>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <p class="meta-label">Easy Returns</p>
+                                <p class="meta-value">30-day return policy</p>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-lock"></i>
+                            <div>
+                                <p class="meta-label">Secure Checkout</p>
+                                <p class="meta-value">SSL encrypted</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs Section -->
+    <section class="product-tabs-section">
+        <div class="container">
+            <div class="tabs-header">
+                <button class="tab-btn active" data-tab="details">Product Details</button>
+                <button class="tab-btn" data-tab="reviews">Rating & Reviews</button>
+                <button class="tab-btn" data-tab="faq">FAQs</button>
+            </div>
+
+            <!-- Details Tab -->
+            <div class="tab-content active" id="details">
+                <div class="details-grid">
+                    <div class="details-item">
+                        <h4>Brand</h4>
+                        <p>ADIDAS</p>
+                    </div>
+                    <div class="details-item">
+                        <h4>Model</h4>
+                        <p>HANDBALL SPEZIAL</p>
+                    </div>
+                    <div class="details-item">
+                        <h4>Material</h4>
+                        <p>Premium Mesh & Synthetic</p>
+                    </div>
+                    <div class="details-item">
+                        <h4>Color</h4>
+                        <p>Multiple Colors Available</p>
+                    </div>
+                    <div class="details-item">
+                        <h4>Size Range</h4>
+                        <p>38 - 45 EU</p>
+                    </div>
+                    <div class="details-item">
+                        <h4>Weight</h4>
+                        <p>~280g per shoe</p>
+                    </div>
+                </div>
+                <div class="details-description">
+                    <h3>Description</h3>
+                    <p>The SPSUNE79 - BEAT FLOW is a revolutionary sneaker designed for modern athletes and style enthusiasts. Combining cutting-edge technology with sleek aesthetics, this shoe offers unparalleled comfort and performance.</p>
+                    <ul>
+                        <li>Lightweight and breathable mesh upper</li>
+                        <li>Advanced cushioning system for maximum comfort</li>
+                        <li>Durable rubber outsole with excellent grip</li>
+                        <li>Perfect for running, training, and casual wear</li>
+                        <li>Stylish design suitable for all occasions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Reviews Tab -->
+            <div class="tab-content" id="reviews">
+                <div class="reviews-section">
+                    <div class="reviews-summary">
+                        <div class="summary-rating">
+                            <div class="rating-number">4.5</div>
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p>Based on 328 reviews</p>
+                        </div>
+                        <div class="rating-breakdown">
+                            <div class="rating-bar-item">
+                                <span>5 <i class="fas fa-star"></i></span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 60%"></div>
+                                </div>
+                                <span>198</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span>4 <i class="fas fa-star"></i></span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 25%"></div>
+                                </div>
+                                <span>82</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span>3 <i class="fas fa-star"></i></span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 10%"></div>
+                                </div>
+                                <span>33</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span>2 <i class="fas fa-star"></i></span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 3%"></div>
+                                </div>
+                                <span>10</span>
+                            </div>
+                            <div class="rating-bar-item">
+                                <span>1 <i class="fas fa-star"></i></span>
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 2%"></div>
+                                </div>
+                                <span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Alex K. <i class="fas fa-check-circle verified"></i></h4>
+                                    <p class="review-date">Purchased on August 15, 2023</p>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <h5>Amazing comfort and quality!</h5>
+                            <p>These shoes are absolutely fantastic! The comfort level is unmatched, and the quality of materials is top-notch. I've been wearing them daily and they still look brand new. Highly recommended!</p>
+                            <div class="review-actions">
+                                <button><i class="fas fa-thumbs-up"></i> Helpful</button>
+                                <button><i class="fas fa-comment"></i> Reply</button>
+                            </div>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Jordan M. <i class="fas fa-check-circle verified"></i></h4>
+                                    <p class="review-date">Purchased on August 10, 2023</p>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                            <h5>Great shoes, perfect fit</h5>
+                            <p>Very satisfied with this purchase. The fit is perfect and they're very comfortable for long walks. The only minor issue is that they took a bit longer to break in, but now they're perfect.</p>
+                            <div class="review-actions">
+                                <button><i class="fas fa-thumbs-up"></i> Helpful</button>
+                                <button><i class="fas fa-comment"></i> Reply</button>
+                            </div>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Sarah J. <i class="fas fa-check-circle verified"></i></h4>
+                                    <p class="review-date">Purchased on August 8, 2023</p>
+                                </div>
+                                <div class="review-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                            <h5>Best purchase ever!</h5>
+                            <p>I cannot express how happy I am with these shoes. The design is sleek, the comfort is exceptional, and the durability is impressive. Definitely worth every penny!</p>
+                            <div class="review-actions">
+                                <button><i class="fas fa-thumbs-up"></i> Helpful</button>
+                                <button><i class="fas fa-comment"></i> Reply</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-load-more">Load More Reviews</button>
+                </div>
+            </section>
+
+            <!-- FAQ Tab -->
+            <div class="tab-content" id="faq">
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What is the return policy?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We offer a 30-day return policy on all our products. If you're not satisfied with your purchase, you can return it for a full refund or exchange.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>How long does shipping take?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Standard shipping typically takes 5-7 business days. Express shipping is available for 2-3 business days delivery.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do you offer size exchange?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, we offer free size exchanges within 30 days of purchase. Please contact our customer service for assistance.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Are these shoes suitable for running?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, the SPSUNE79 - BEAT FLOW is designed for both casual wear and athletic activities including running and training.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What is the warranty period?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We provide a 1-year warranty covering manufacturing defects. Please check the warranty card included in your package for full details.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">You might also like</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/product 2.jfif" alt="Related Product 1">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">LIGHTSPED REBORN MET</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5/5</span>
+                        </div>
+                        <p class="product-price">Rp.450.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/product 3.jfif" alt="Related Product 2">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">KUSMA</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0/5</span>
+                        </div>
+                        <p class="product-price">Rp.380.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/product 1.jfif" alt="Related Product 3">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">LUNATIC ALPHA</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5/5</span>
+                        </div>
+                        <p class="product-price">Rp.350.000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="img/product 4.jfif" alt="Related Product 4">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">CATALYST VOYAGE FC</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5/5</span>
+                        </div>
+                        <p class="product-price">Rp.420.000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button class="btn-subscribe">Subscribe to Newsletter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SNEAKERSKUY</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-github"></i>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Shop.co © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

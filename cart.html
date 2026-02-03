@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Sneakerskuy</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>SNEAKERSKUY</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#newarrivals">On Sale</a></li>
+                        <li><a href="index.html#categories">New Arrivals</a></li>
+                        <li><a href="index.html#brands">Brands</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-icons">
+                    <input type="text" placeholder="Search for products..." class="search-bar">
+                    <i class="fas fa-shopping-cart"></i>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-header">
+                <h1>YOUR SHOPPING CART</h1>
+                <p class="cart-items-count">3 items in cart</p>
+            </div>
+
+            <div class="cart-content">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <!-- Cart Item 1 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="img/product 1.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                        </div>
+                        <div class="cart-item-details">
+                            <h3>ADIDAS HANDBALL SPEZIAL</h3>
+                            <p class="cart-item-sku">SKU: 12345</p>
+                            <div class="cart-item-options">
+                                <span class="size-option">Size: 42</span>
+                                <span class="color-option">Color: White</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn minus-btn">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" value="1" class="qty-input" readonly>
+                            <button class="qty-btn plus-btn">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="cart-item-price">
+                            <p class="price">Rp.212.000</p>
+                            <p class="total">Rp.212.000</p>
+                        </div>
+                        <div class="cart-item-remove">
+                            <button class="remove-btn" title="Remove from cart">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cart Item 2 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="img/product 2.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                        </div>
+                        <div class="cart-item-details">
+                            <h3>ADIDAS HANDBALL SPEZIAL</h3>
+                            <p class="cart-item-sku">SKU: 12346</p>
+                            <div class="cart-item-options">
+                                <span class="size-option">Size: 40</span>
+                                <span class="color-option">Color: Black</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn minus-btn">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" value="2" class="qty-input" readonly>
+                            <button class="qty-btn plus-btn">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="cart-item-price">
+                            <p class="price">Rp.1.200.000</p>
+                            <p class="total">Rp.2.400.000</p>
+                        </div>
+                        <div class="cart-item-remove">
+                            <button class="remove-btn" title="Remove from cart">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cart Item 3 -->
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            <img src="img/product 3.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                        </div>
+                        <div class="cart-item-details">
+                            <h3>ADIDAS HANDBALL SPEZIAL</h3>
+                            <p class="cart-item-sku">SKU: 12347</p>
+                            <div class="cart-item-options">
+                                <span class="size-option">Size: 43</span>
+                                <span class="color-option">Color: Blue</span>
+                            </div>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="qty-btn minus-btn">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <input type="number" value="1" class="qty-input" readonly>
+                            <button class="qty-btn plus-btn">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="cart-item-price">
+                            <p class="price">Rp.180.000</p>
+                            <p class="total">Rp.180.000</p>
+                        </div>
+                        <div class="cart-item-remove">
+                            <button class="remove-btn" title="Remove from cart">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary">
+                    <h2>Order Summary</h2>
+                    
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span>Rp.2.792.000</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>Rp.50.000</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (10%)</span>
+                        <span>Rp.279.200</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row total-row">
+                        <span>Total</span>
+                        <span>Rp.3.121.200</span>
+                    </div>
+
+                    <div class="promo-section">
+                        <input type="text" placeholder="Enter promo code" class="promo-input">
+                        <button class="btn-promo">Apply</button>
+                    </div>
+
+                    <button class="btn-checkout">Proceed to Checkout</button>
+                    <a href="index.html" class="btn-continue-shopping">Continue Shopping</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SNEAKERSKUY</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-github"></i>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Shop.co © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
