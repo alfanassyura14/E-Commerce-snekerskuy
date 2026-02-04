@@ -1,0 +1,76 @@
+/* Newsletter Section */
+.newsletter-section {
+    padding: 60px 0;
+    background: #f9f9f9;
+}
+
+.newsletter-box {
+    background: #c41e3a;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.newsletter-box h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.newsletter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.input-group {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    font-size: 14px;
+}
+
+.btn-subscribe {
+    background: white;
+    color: #c41e3a;
+    padding: 15px 50px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-subscribe:hover {
+    background: #f5f5f5;
+    transform: translateY(-2px);
+}
+
+/* Responsive Newsletter */
+@media (max-width: 480px) {
+    .newsletter-box {
+        padding: 30px 20px;
+    }
+
+    .newsletter-box h2 {
+        font-size: 24px;
+    }
+}

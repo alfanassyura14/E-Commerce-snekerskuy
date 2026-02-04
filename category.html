@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Category - Sneakerskuy</title>
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="assets/css/01-common.css">
+    <!-- Header CSS -->
+    <link rel="stylesheet" href="assets/css/02-header.css">
+    <!-- Products CSS -->
+    <link rel="stylesheet" href="assets/css/05-products.css">
+    <!-- Category CSS -->
+    <link rel="stylesheet" href="assets/css/12-category.css">
+    <!-- Newsletter CSS -->
+    <link rel="stylesheet" href="assets/css/08-newsletter.css">
+    <!-- Footer CSS -->
+    <link rel="stylesheet" href="assets/css/09-footer.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>SNEAKERSKUY</h1>
+                </div>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#newarrivals">On Sale</a></li>
+                        <li><a href="#categories">New Arrivals</a></li>
+                        <li><a href="#brands">Brands</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-icons">
+                    <input type="text" placeholder="Search for products..." class="search-bar">
+                    <a href="cart.html" title="View cart">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a> / <span id="category-name">Footwear</span>
+        </div>
+    </div>
+
+    <!-- Category Page -->
+    <section class="category-page">
+        <div class="container">
+            <div class="category-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <div class="filter-section">
+                        <h3>Filters <i class="fas fa-sliders-h"></i></h3>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h4>T-Shirts</h4>
+                        <label><input type="checkbox"> <i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h4>Shorts</h4>
+                        <label><input type="checkbox"> <i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h4>Shirts</h4>
+                        <label><input type="checkbox"> <i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h4>Hoodie</h4>
+                        <label><input type="checkbox"> <i class="fas fa-chevron-right"></i></label>
+                    </div>
+                    
+                    <div class="filter-section">
+                        <h4>Jeans</h4>
+                        <label><input type="checkbox"> <i class="fas fa-chevron-right"></i></label>
+                    </div>
+
+                    <div class="filter-section price-filter">
+                        <h4>Price</h4>
+                        <input type="range" min="0" max="500000" value="250000" class="price-slider">
+                        <div class="price-range">Rp50.000 - Rp250.000</div>
+                    </div>
+
+                    <div class="filter-section colors-filter">
+                        <h4>Main Colors</h4>
+                        <div class="color-options">
+                            <span class="color-circle" style="background: #4CAF50;"></span>
+                            <span class="color-circle" style="background: #FF5722;"></span>
+                            <span class="color-circle" style="background: #FFEB3B;"></span>
+                            <span class="color-circle" style="background: #FFC107;"></span>
+                            <span class="color-circle" style="background: #00BCD4;"></span>
+                            <span class="color-circle" style="background: #2196F3;"></span>
+                            <span class="color-circle" style="background: #9C27B0;"></span>
+                            <span class="color-circle" style="background: #E91E63;"></span>
+                            <span class="color-circle" style="background: #fff; border: 1px solid #ddd;"></span>
+                            <span class="color-circle" style="background: #795548;"></span>
+                            <span class="color-circle" style="background: #000;"></span>
+                        </div>
+                    </div>
+
+                    <div class="filter-section size-filter">
+                        <h4>Size</h4>
+                        <div class="size-options">
+                            <button class="size-btn">XX-Small</button>
+                            <button class="size-btn">X-Small</button>
+                            <button class="size-btn">Small</button>
+                            <button class="size-btn">Medium</button>
+                            <button class="size-btn">Large</button>
+                            <button class="size-btn">X-Large</button>
+                            <button class="size-btn">XX-Large</button>
+                            <button class="size-btn">3X-Large</button>
+                            <button class="size-btn">4X-Large</button>
+                        </div>
+                    </div>
+
+                    <div class="filter-section dress-style-filter">
+                        <h4>Dress Style</h4>
+                        <label><input type="checkbox"> Casual <i class="fas fa-chevron-right"></i></label>
+                        <label><input type="checkbox"> Formal <i class="fas fa-chevron-right"></i></label>
+                        <label><input type="checkbox"> Party <i class="fas fa-chevron-right"></i></label>
+                        <label><input type="checkbox"> Gym <i class="fas fa-chevron-right"></i></label>
+                    </div>
+
+                    <button class="apply-filter-btn">Apply Filter</button>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="category-products">
+                    <div class="category-header">
+                        <h2 id="category-title">Footwear</h2>
+                        <div class="sort-filter">
+                            <span>Showing 1-10 of 100 Products</span>
+                            <select class="sort-select">
+                                <option>Most Popular</option>
+                                <option>Newest</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="products-grid">
+                        <!-- Product 1 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 1.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">ADIDAS HANDBALL SPEZIAL</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp450.000</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 2.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">ADIDAS HANDBALL SPEZIAL</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>4.0/5</span>
+                                </div>
+                                <p class="product-price">Rp490.000 <span class="old-price">Rp635.000</span> <span class="discount">-30%</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 3.jfif" alt="LUNATIC ACHENA">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">LUNATIC ACHENA</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp950.000 <span class="old-price">Rp1.190.000</span> <span class="discount">-20%</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 1.jfif" alt="LIGHTSPEED REDESIGN MERCURIAL">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">LIGHTSPEED REDESIGN MERCURIAL</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp450.000</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 2.jfif" alt="ADIDAS HANDBALL SPEZIAL">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">ADIDAS HANDBALL SPEZIAL</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>4.0/5</span>
+                                </div>
+                                <p class="product-price">Rp490.000 <span class="old-price">Rp635.000</span> <span class="discount">-30%</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 3.jfif" alt="LUNATIC ACHENA">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">LUNATIC ACHENA</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp950.000 <span class="old-price">Rp1.190.000</span> <span class="discount">-20%</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 4.jfif" alt="LIGHTSPEED REDESIGN MERCURIAL">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">LIGHTSPEED REDESIGN MERCURIAL</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp450.000</p>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 1.jfif" alt="ADIDAS">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">ADIDAS</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span>4.0/5</span>
+                                </div>
+                                <p class="product-price">Rp490.000 <span class="old-price">Rp635.000</span> <span class="discount">-30%</span></p>
+                            </div>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="img/product 2.jfif" alt="LUNATIC ACHENA">
+                            </div>
+                            <div class="product-info">
+                                <h3 class="product-name">LUNATIC ACHENA</h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>4.5/5</span>
+                                </div>
+                                <p class="product-price">Rp950.000 <span class="old-price">Rp1.190.000</span> <span class="discount">-20%</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="pagination-btn"><i class="fas fa-chevron-left"></i> Previous</button>
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn">...</button>
+                        <button class="pagination-btn">8</button>
+                        <button class="pagination-btn">9</button>
+                        <button class="pagination-btn">10</button>
+                        <button class="pagination-btn">Next <i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>STAY UPTO DATE ABOUT OUR LATEST OFFERS</h2>
+                <div class="newsletter-form">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Enter your email address">
+                    </div>
+                    <button class="btn-subscribe">Subscribe to Newsletter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SNEAKERSKUY</h3>
+                    <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+                    <div class="social-icons">
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-facebook"></i>
+                        <i class="fab fa-instagram"></i>
+                        <i class="fab fa-github"></i>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Works</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Customer Support</a></li>
+                        <li><a href="#">Delivery Details</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>FAQ</h4>
+                    <ul>
+                        <li><a href="#">Account</a></li>
+                        <li><a href="#">Manage Deliveries</a></li>
+                        <li><a href="#">Orders</a></li>
+                        <li><a href="#">Payments</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Free eBooks</a></li>
+                        <li><a href="#">Development Tutorial</a></li>
+                        <li><a href="#">How to - Blog</a></li>
+                        <li><a href="#">Youtube Playlist</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Shop.co © 2000-2023, All Rights Reserved</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-google-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Common JS -->
+    <script src="assets/js/common.js"></script>
+    <!-- Header JS -->
+    <script src="assets/js/header.js"></script>
+    <!-- Category JS -->
+    <script src="assets/js/category.js"></script>
+    <script>
+        // Get category from URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const category = urlParams.get('category') || 'Footwear';
+        
+        // Update page title and category name
+        document.getElementById('category-name').textContent = category;
+        document.getElementById('category-title').textContent = category;
+        document.title = category + ' - Sneakerskuy';
+    </script>
+</body>
+</html>
